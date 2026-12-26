@@ -53,7 +53,7 @@
       "slug": "critical-facilities-manager",
       "name": "Critical Facilities Manager",
       "status": "Released",
-      "version": "v0.3.0",
+      "version": "v0.3.1",
       "description": "An operations and commissioning platform for critical facilities: a role-guarded REST API with a plain web interface over it.",
       "result": "Mutual-exclusion constraints stop simultaneous maintenance on redundant equipment — the second order is rejected with a 409 naming the constraint and the conflicting order.",
       "limitation": "Tokens are shared secrets rather than user accounts, and two starts sent at the same moment can still both pass the constraint check.",
@@ -66,7 +66,7 @@
       ],
       "links": {
         "repo": "https://github.com/NishikawaButterfly/critical-facilities-manager",
-        "release": "https://github.com/NishikawaButterfly/critical-facilities-manager/releases/tag/v0.3.0"
+        "release": "https://github.com/NishikawaButterfly/critical-facilities-manager/releases/tag/v0.3.1"
       },
       "image": null
     },
@@ -74,9 +74,9 @@
       "slug": "pv-bess-hybrid",
       "name": "PV-BESS dispatch model",
       "status": "Released",
-      "version": "v0.1.0",
+      "version": "v0.2.0",
       "description": "A dispatch and investment model for solar-plus-battery plants, solved as a mixed-integer program with HiGHS.",
-      "result": "Solver benchmarks per horizon are published including the full-year run that did not finish, together with the script that reproduces the attempt.",
+      "result": "A full year of hourly data takes about ten seconds, with a proof that no schedule is better. The published benchmarks include the case that still does not finish.",
       "limitation": "Dispatch plus unlevered, pre-tax investment math only — no electrical design, no price forecasting, and no taxes, debt, or grants.",
       "tech": [
         "Python",
@@ -86,7 +86,7 @@
       ],
       "links": {
         "repo": "https://github.com/NishikawaButterfly/pv-bess-hybrid",
-        "release": "https://github.com/NishikawaButterfly/pv-bess-hybrid/releases/tag/v0.1.0",
+        "release": "https://github.com/NishikawaButterfly/pv-bess-hybrid/releases/tag/v0.2.0",
         "demo": "https://pv-bess-hybrid.fly.dev/",
         "video": "https://github.com/NishikawaButterfly/pv-bess-hybrid/releases/download/v0.1.0/pvbess-demo.mp4",
         "case_study": "/case-studies.html#year-does-not-fit"
@@ -100,7 +100,7 @@
       "status": "Released",
       "version": "v0.2.0",
       "description": "A cash-flow and financing model for energy assets, in plain Python with no runtime dependencies.",
-      "result": "The seeded Monte Carlo is reproducible number for number, and every worked example in the docs is hand-calculated and pinned by tests.",
+      "result": "The seeded Monte Carlo is reproducible number for number, and a test compares every figure of the worked example in the docs with the model.",
       "limitation": "Sensitivities are one-at-a-time single-parameter variants, and nothing it produces is investment advice.",
       "tech": [
         "plain Python, zero runtime dependencies",
