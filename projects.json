@@ -136,7 +136,7 @@
       "slug": "sudoku-pwa",
       "name": "Sudoku Instant",
       "status": "Released",
-      "version": "v1.1.0",
+      "version": "v1.1.1",
       "description": "A sudoku game as an installable progressive web app with six difficulty levels, offline play, and full keyboard support.",
       "result": "All 24 puzzles are confirmed by a bounded solver to have exactly one solution, and Playwright plays the app through on desktop and mobile viewports.",
       "limitation": "Difficulty is approximated by clue count rather than rated solving techniques, and progress lives in one browser profile with no sync.",
@@ -147,7 +147,7 @@
       ],
       "links": {
         "repo": "https://github.com/NishikawaButterfly/sudoku-pwa",
-        "release": "https://github.com/NishikawaButterfly/sudoku-pwa/releases/tag/v1.1.0",
+        "release": "https://github.com/NishikawaButterfly/sudoku-pwa/releases/tag/v1.1.1",
         "demo": "https://nishikawabutterfly.github.io/sudoku-pwa/"
       },
       "image": "/assets/projects/sudoku-pwa.png",
