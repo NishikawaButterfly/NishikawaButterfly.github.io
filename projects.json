@@ -30,9 +30,9 @@
       "slug": "electrical-asset-validator",
       "name": "Electrical Asset Validator",
       "status": "Released",
-      "version": "v0.2.0",
+      "version": "v0.3.0",
       "description": "A self-hosted web app that validates CSV and XLSX electrical asset registers and diffs two revisions by stable asset tag.",
-      "result": "Both file formats go through exactly the same nine-column rule set, and every finding names the row and field it refers to.",
+      "result": "Both file formats go through exactly the same nine-column rule set, and findings name the row, the field, and the value they refer to.",
       "limitation": "Optional shared-secret tokens rather than user accounts; processing is synchronous and bounded, and rules check data quality, not electrical-code compliance.",
       "tech": [
         "FastAPI",
@@ -42,12 +42,12 @@
       ],
       "links": {
         "repo": "https://github.com/NishikawaButterfly/electrical-asset-validator",
-        "release": "https://github.com/NishikawaButterfly/electrical-asset-validator/releases/tag/v0.2.0",
+        "release": "https://github.com/NishikawaButterfly/electrical-asset-validator/releases/tag/v0.3.0",
         "demo": "https://electrical-asset-validator.fly.dev/",
         "video": "https://github.com/NishikawaButterfly/electrical-asset-validator/releases/download/v0.1.0/validator-demo.mp4"
       },
-      "image": "/assets/projects/electrical-asset-validator.png",
-      "image_alt": "Validation results dashboard with quality score, issue metrics, filters, and row-level findings"
+      "image": "/assets/projects/electrical-asset-validator.jpg",
+      "image_alt": "Electrical Asset Validator with the result of a sample register: a score of 58.2, 7 errors, 5 warnings, and the first findings"
     },
     {
       "slug": "critical-facilities-manager",
