@@ -79,12 +79,12 @@
           </div>
           <div class="card-body">
             <h2>Critical Facilities Manager</h2>
-            <p class="card-meta">Released · v0.3.0</p>
+            <p class="card-meta">Released · v0.3.1</p>
             <p>An operations and commissioning platform for critical facilities: a role-guarded REST API with a plain web interface over it.</p>
             <p class="card-result"><strong>Result:</strong> Mutual-exclusion constraints stop simultaneous maintenance on redundant equipment — the second order is rejected with a 409 naming the constraint and the conflicting order.</p>
             <p class="card-limit">Limitation: Tokens are shared secrets rather than user accounts, and two starts sent at the same moment can still both pass the constraint check.</p>
             <p class="tech">Python · FastAPI · SQLAlchemy with Alembic · PostgreSQL or SQLite · plain JavaScript</p>
-            <p class="links"><a href="https://github.com/NishikawaButterfly/critical-facilities-manager">Repository</a> · <a href="https://github.com/NishikawaButterfly/critical-facilities-manager/releases/tag/v0.3.0">Release v0.3.0</a></p>
+            <p class="links"><a href="https://github.com/NishikawaButterfly/critical-facilities-manager">Repository</a> · <a href="https://github.com/NishikawaButterfly/critical-facilities-manager/releases/tag/v0.3.1">Release v0.3.1</a></p>
           </div>
         </article>
         <article class="project-card" id="pv-bess-hybrid">
@@ -93,12 +93,12 @@
           </div>
           <div class="card-body">
             <h2>PV-BESS dispatch model</h2>
-            <p class="card-meta">Released · v0.1.0</p>
+            <p class="card-meta">Released · v0.2.0</p>
             <p>A dispatch and investment model for solar-plus-battery plants, solved as a mixed-integer program with HiGHS.</p>
-            <p class="card-result"><strong>Result:</strong> Solver benchmarks per horizon are published including the full-year run that did not finish, together with the script that reproduces the attempt.</p>
+            <p class="card-result"><strong>Result:</strong> A full year of hourly data takes about ten seconds, with a proof that no schedule is better. The published benchmarks include the case that still does not finish.</p>
             <p class="card-limit">Limitation: Dispatch plus unlevered, pre-tax investment math only — no electrical design, no price forecasting, and no taxes, debt, or grants.</p>
             <p class="tech">Python · SciPy MILP (HiGHS) · optional FastAPI API · dependency-free results page</p>
-            <p class="links"><a href="https://github.com/NishikawaButterfly/pv-bess-hybrid">Repository</a> · <a href="https://github.com/NishikawaButterfly/pv-bess-hybrid/releases/tag/v0.1.0">Release v0.1.0</a> · <a href="https://pv-bess-hybrid.fly.dev/">Live demo</a> · <a href="https://github.com/NishikawaButterfly/pv-bess-hybrid/releases/download/v0.1.0/pvbess-demo.mp4">Demo video</a> · <a href="/case-studies.html#year-does-not-fit">Case study</a></p>
+            <p class="links"><a href="https://github.com/NishikawaButterfly/pv-bess-hybrid">Repository</a> · <a href="https://github.com/NishikawaButterfly/pv-bess-hybrid/releases/tag/v0.2.0">Release v0.2.0</a> · <a href="https://pv-bess-hybrid.fly.dev/">Live demo</a> · <a href="https://github.com/NishikawaButterfly/pv-bess-hybrid/releases/download/v0.1.0/pvbess-demo.mp4">Demo video</a> · <a href="/case-studies.html#year-does-not-fit">Case study</a></p>
           </div>
         </article>
         <article class="project-card" id="energy-investment-lab">
@@ -109,7 +109,7 @@
             <h2>Energy Investment Lab</h2>
             <p class="card-meta">Released · v0.2.0</p>
             <p>A cash-flow and financing model for energy assets, in plain Python with no runtime dependencies.</p>
-            <p class="card-result"><strong>Result:</strong> The seeded Monte Carlo is reproducible number for number, and every worked example in the docs is hand-calculated and pinned by tests.</p>
+            <p class="card-result"><strong>Result:</strong> The seeded Monte Carlo is reproducible number for number, and a test compares every figure of the worked example in the docs with the model.</p>
             <p class="card-limit">Limitation: Sensitivities are one-at-a-time single-parameter variants, and nothing it produces is investment advice.</p>
             <p class="tech">plain Python, zero runtime dependencies · CLI</p>
             <p class="links"><a href="https://github.com/NishikawaButterfly/energy-investment-lab">Repository</a> · <a href="https://github.com/NishikawaButterfly/energy-investment-lab/releases/tag/v0.2.0">Release v0.2.0</a></p>
