@@ -98,7 +98,7 @@
       "slug": "energy-investment-lab",
       "name": "Energy Investment Lab",
       "status": "Released",
-      "version": "v0.1.0",
+      "version": "v0.2.0",
       "description": "A cash-flow and financing model for energy assets, in plain Python with no runtime dependencies.",
       "result": "The seeded Monte Carlo is reproducible number for number, and every worked example in the docs is hand-calculated and pinned by tests.",
       "limitation": "Sensitivities are one-at-a-time single-parameter variants, and nothing it produces is investment advice.",
@@ -108,7 +108,7 @@
       ],
       "links": {
         "repo": "https://github.com/NishikawaButterfly/energy-investment-lab",
-        "release": "https://github.com/NishikawaButterfly/energy-investment-lab/releases/tag/v0.1.0"
+        "release": "https://github.com/NishikawaButterfly/energy-investment-lab/releases/tag/v0.2.0"
       },
       "image": null
     },
