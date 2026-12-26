@@ -116,7 +116,7 @@
       "slug": "quant-risk-engine",
       "name": "Quant Risk Engine",
       "status": "Released",
-      "version": "v0.2.0",
+      "version": "v0.2.1",
       "description": "A reproducible portfolio-analytics and market-risk engine for public securities — deliberately not a prediction tool.",
       "result": "The backtest interface exposes only observations strictly preceding the decision date, and a deliberately cheating policy in the tests prices what peeking would be worth.",
       "limitation": "Measures what a supplied price history did, under stated conventions — it forecasts nothing and recommends nothing.",
@@ -127,7 +127,7 @@
       ],
       "links": {
         "repo": "https://github.com/NishikawaButterfly/quant-risk-engine",
-        "release": "https://github.com/NishikawaButterfly/quant-risk-engine/releases/tag/v0.2.0",
+        "release": "https://github.com/NishikawaButterfly/quant-risk-engine/releases/tag/v0.2.1",
         "case_study": "/case-studies.html#look-ahead"
       },
       "image": null
