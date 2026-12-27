@@ -53,10 +53,10 @@
       "slug": "critical-facilities-manager",
       "name": "Critical Facilities Manager",
       "status": "Released",
-      "version": "v0.3.1",
+      "version": "v0.3.2",
       "description": "An operations and commissioning platform for critical facilities: a role-guarded REST API with a plain web interface over it.",
       "result": "Mutual-exclusion constraints stop simultaneous maintenance on redundant equipment — the second order is rejected with a 409 naming the constraint and the conflicting order.",
-      "limitation": "Tokens are shared secrets rather than user accounts, and two starts sent at the same moment can still both pass the constraint check.",
+      "limitation": "Access is by API token, without passwords or single sign-on, and the web page only reads and moves orders; everything else goes through the API.",
       "tech": [
         "Python",
         "FastAPI",
@@ -66,7 +66,7 @@
       ],
       "links": {
         "repo": "https://github.com/NishikawaButterfly/critical-facilities-manager",
-        "release": "https://github.com/NishikawaButterfly/critical-facilities-manager/releases/tag/v0.3.1"
+        "release": "https://github.com/NishikawaButterfly/critical-facilities-manager/releases/tag/v0.3.2"
       },
       "image": null
     },
