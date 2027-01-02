@@ -30,10 +30,10 @@
       "slug": "electrical-asset-validator",
       "name": "Electrical Asset Validator",
       "status": "Released",
-      "version": "v0.3.0",
-      "description": "A self-hosted web app that validates CSV and XLSX electrical asset registers and diffs two revisions by stable asset tag.",
-      "result": "Both file formats go through exactly the same nine-column rule set, and findings name the row, the field, and the value they refer to.",
-      "limitation": "Optional shared-secret tokens rather than user accounts; processing is synchronous and bounded, and rules check data quality, not electrical-code compliance.",
+      "version": "v0.4.0",
+      "description": "A self-hosted web app that validates CSV and XLSX electrical asset registers and diffs two revisions by stable asset tag, with PDF and Excel reports of both and a page in eleven languages.",
+      "result": "Every validation says first whether the register can be accepted, which is exactly when no error was found, whatever its score. Errors and warnings come with the row, the field, and the value they refer to, and both file formats go through the same nine-column rule set.",
+      "limitation": "Optional shared-secret tokens rather than user accounts; processing is synchronous and bounded, and rules check data quality, not electrical-code compliance. The messages of the findings, the reports, the API and the documents stay in English, and the translations of the page were not reviewed by native speakers.",
       "tech": [
         "FastAPI",
         "React + TypeScript",
@@ -42,12 +42,12 @@
       ],
       "links": {
         "repo": "https://github.com/NishikawaButterfly/electrical-asset-validator",
-        "release": "https://github.com/NishikawaButterfly/electrical-asset-validator/releases/tag/v0.3.0",
+        "release": "https://github.com/NishikawaButterfly/electrical-asset-validator/releases/tag/v0.4.0",
         "demo": "https://electrical-asset-validator.fly.dev/",
         "video": "https://github.com/NishikawaButterfly/electrical-asset-validator/releases/download/v0.1.0/validator-demo.mp4"
       },
       "image": "/assets/projects/electrical-asset-validator.jpg",
-      "image_alt": "Electrical Asset Validator with the result of a sample register: a score of 58.2, 7 errors, 5 warnings, and the first findings"
+      "image_alt": "Electrical Asset Validator with the result of a sample register: it cannot be accepted, because the rules found 7 errors; below that, a score of 58.2, 17 rows, 7 errors and 5 warnings, and the start of the findings"
     },
     {
       "slug": "critical-facilities-manager",
@@ -136,10 +136,10 @@
       "slug": "sudoku-pwa",
       "name": "Sudoku Instant",
       "status": "Released",
-      "version": "v1.1.2",
-      "description": "A sudoku game as an installable progressive web app with six difficulty levels, offline play, and full keyboard support.",
-      "result": "All 24 puzzles are confirmed by a bounded solver to have exactly one solution, and Playwright plays the app through on desktop and mobile viewports.",
-      "limitation": "Difficulty is approximated by clue count rather than rated solving techniques, and progress lives in one browser profile with no sync.",
+      "version": "v1.2.0",
+      "description": "A sudoku game as an installable progressive web app with six difficulty levels, offline play, and full keyboard support, in eleven languages.",
+      "result": "All 24 puzzles are confirmed by a bounded solver to have exactly one solution, and Playwright plays the app through on desktop and mobile viewports. A selector on the menu and below the game changes the language without losing the game.",
+      "limitation": "Difficulty is approximated by clue count rather than rated solving techniques, and progress lives in one browser profile with no sync. The translations were not reviewed by native speakers, and the web manifest and the descriptions that search engines read stay in English.",
       "tech": [
         "plain JavaScript, no framework",
         "service worker",
@@ -147,7 +147,7 @@
       ],
       "links": {
         "repo": "https://github.com/NishikawaButterfly/sudoku-pwa",
-        "release": "https://github.com/NishikawaButterfly/sudoku-pwa/releases/tag/v1.1.2",
+        "release": "https://github.com/NishikawaButterfly/sudoku-pwa/releases/tag/v1.2.0",
         "demo": "https://nishikawabutterfly.github.io/sudoku-pwa/"
       },
       "image": "/assets/projects/sudoku-pwa.png",
